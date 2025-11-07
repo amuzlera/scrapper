@@ -1,0 +1,8 @@
+/downloads
+*.db
+*local_run.py
+*__pycache__/
+*.egg-info/
+.vscode/
+raw_downloads/
+*-pipeline-data/

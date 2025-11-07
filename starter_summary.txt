@@ -1,0 +1,121 @@
+🏛️ 1. Congreso de la Nación Argentina
+
+📍 https://www.congreso.gob.ar/
+
+Contenido:
+
+Trámites parlamentarios (proyectos presentados, autores, comisiones, estado).
+
+Diario de sesiones.
+
+Órdenes del día y dictámenes de comisión.
+
+Utilidad: núcleo principal para extraer:
+
+Actividad legislativa (proyectos presentados, tipo de iniciativa).
+
+Autores individuales o por bloque.
+
+Seguimiento de cada proyecto hasta sanción.
+
+Formato: HTML con estructura clara (scrapeable con BeautifulSoup).
+
+🧾 2. Senado de la Nación
+
+📍 https://www.senado.gob.ar/
+
+Contenido:
+
+Trámites parlamentarios propios del Senado.
+
+Expedientes, giros a comisión, votaciones y versiones taquigráficas.
+
+Utilidad: completar la parte alta del proceso legislativo.
+
+Datos clave:
+
+Senadores autores o coautores.
+
+Estado del expediente en Senado.
+
+Texto completo de las leyes sancionadas.
+
+🧩 3. Diputados de la Nación
+
+📍 https://www.hcdn.gob.ar/
+
+Contenido:
+
+Trámites parlamentarios (proyectos, resoluciones, declaraciones).
+
+Autores, bloques políticos, fechas, estado.
+
+Asistencia (a veces disponible en PDFs o informes).
+
+Utilidad: medir la productividad individual o por bloque.
+
+Datos clave:
+
+Listado de iniciativas por diputado.
+
+Cantidad de firmas, giros, comisiones involucradas.
+
+📜 4. Boletín Oficial
+
+📍 https://www.boletinoficial.gob.ar/
+
+Contenido:
+
+Publicación final de leyes sancionadas.
+
+Número de ley, fecha de promulgación y texto completo.
+
+Utilidad: validar qué proyectos llegaron a ser ley.
+
+Scraping: posible, pero hay que paginar y manejar PDFs.
+
+🧮 5. Datos Abiertos del Congreso
+
+📍 https://datos.hcdn.gob.ar/
+
+📍 https://datos.senado.gob.ar/
+ (menos actualizado)
+
+Contenido:
+
+Datasets abiertos con estructura CSV/JSON.
+
+Proyectos de ley, autores, tipo, fecha, bloque político.
+
+Utilidad: entrada directa sin scraping manual.
+
+Tip: ideal para construir tu base inicial o validar scraping.
+
+👥 6. Oficina de Transparencia o Informes Legislativos
+
+📍 https://www.hcdn.gob.ar/secparl/taquigraficas.html
+
+📍 https://www.senado.gob.ar/parlamentario/versiones
+
+📍 (a veces también en boletines de prensa)
+
+Contenido:
+
+Versiones taquigráficas y actas de sesiones.
+
+Asistencia, intervenciones y debates.
+
+Utilidad: medir presencia y participación (presentismo y actividad oral).
+
+Scraping: PDFs o HTML; más sucio pero valioso.
+
+⚖️ Resumen general
+Fuente	Tipo de información	Formato	Valor para análisis
+Congreso.gob.ar	Actividad legislativa general	HTML	Alto
+Senado.gob.ar	Actividad del Senado	HTML / PDF	Alto
+HCDN.gob.ar	Actividad de Diputados	HTML	Muy alto
+BoletinOficial.gob.ar	Leyes promulgadas	HTML / PDF	Medio-Alto
+Datos.hcdn.gob.ar	Datasets estructurados	CSV / JSON	Excelente punto de partida
+Versiones taquigráficas	Asistencia y participación	PDF	Medio pero único
+
+¿Querés que te agrupe cuáles son los endpoints o secciones específicas de cada sitio que conviene scrapear (por ejemplo, URL base + filtros para los trámites parlamentarios)? Así te armo una tabla lista para desarrollar el scraper.
